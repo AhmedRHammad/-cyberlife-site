@@ -677,46 +677,10 @@
 
     <div class="video-wrap">
       <div class="video-frame">
-        <!--
-          ====================================================
-          REPLACE THIS PLACEHOLDER WITH YOUR ACTUAL VIDEO
-          ====================================================
-
-          OPTION A — YouTube embed (easiest):
-          1. Upload your video to YouTube (unlisted is fine).
-          2. Replace the <div class="video-placeholder">...</div> block below with:
-             <iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"
-                     title="CyberLife Presentation"
-                     allowfullscreen></iframe>
-
-          OPTION B — Local file:
-          1. Drop your video file into the same folder as this site, e.g. presentation.mp4
-          2. Replace the placeholder with:
-             <video controls poster="poster.jpg">
-               <source src="presentation.mp4" type="video/mp4" />
-             </video>
-        -->
-        <div class="video-placeholder" id="video-placeholder">
-          <div class="video-placeholder__grid"></div>
-          <div class="video-placeholder__inner">
-            <div class="video-placeholder__icon" aria-hidden="true">
-              <svg viewBox="0 0 60 60" fill="none">
-                <circle cx="30" cy="30" r="28" stroke="currentColor" stroke-width="1.5"/>
-                <circle cx="30" cy="30" r="20" stroke="currentColor" stroke-width="1" opacity="0.4"/>
-                <polygon points="25,20 25,40 42,30" fill="currentColor"/>
-              </svg>
-            </div>
-            <div class="video-placeholder__label">PRESENTATION VIDEO</div>
-            <div class="video-placeholder__sub">[ embed YouTube link or upload .mp4 here ]</div>
-            <div class="video-placeholder__bars">
-              <span></span><span></span><span></span><span></span><span></span>
-            </div>
-          </div>
-          <div class="video-placeholder__corner video-placeholder__corner--tl"></div>
-          <div class="video-placeholder__corner video-placeholder__corner--tr"></div>
-          <div class="video-placeholder__corner video-placeholder__corner--bl"></div>
-          <div class="video-placeholder__corner video-placeholder__corner--br"></div>
-        </div>
+        <video controls style="width:100%;border-radius:4px;">
+          <source src="CyberLife_Video Presentation.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
       </div>
 
       <div class="video-meta">
@@ -750,6 +714,7 @@
       </div>
       <div class="footer__team">
         <div class="footer__team-head">/// GROUP 2 &mdash; ENG 2575</div>
+        <div style="font-size:0.7rem;opacity:0.5;margin-bottom:0.5rem;letter-spacing:0.05em;">2026 SP · ENG 2575 HD48 [43472] · Technical Writing · NYC College of Technology</div>
         <ul>
           <li>Mohamed Elmonoufy &mdash; opening &amp; framing</li>
           <li>Zeke Ferreira &mdash; market &amp; cost analysis</li>
